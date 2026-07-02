@@ -1,2 +1,2 @@
 # network-security-assignment
-Beginning of July Practical Assignment
+CyberSecurity Intermediate_Beginning of July Practical Assignment,2026
